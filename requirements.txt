@@ -1,0 +1,5 @@
+aiohttp
+httpx
+pycryptodome
+urllib3
+google-play-scraper
